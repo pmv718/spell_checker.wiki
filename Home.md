@@ -29,8 +29,8 @@
 
  ` console.log('Corrected word : '+correctSpell.query);`
 
- ##Known issues : 
+ ## Known issues : 
    Currently Domain-based spell checker supports only one edit as default.
 
-  ##Road map : 
+  ## Road map : 
    A more enhanced version of this should be able to modify its edits for each word to bring up an exact corrected match for the   wrong word.
