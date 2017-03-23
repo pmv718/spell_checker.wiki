@@ -2,9 +2,12 @@
 
  If a word or sentence is passed as an argument to the spell checker, the following are the possibilities:     
  When you pass a word or sentence as an argument to the spell checker, it performs the following steps:  
-1. Checks whether or not the word is present in the built-in dictionary. If present,  the word is assumed to be correct.  
-2. If the check against the dictionary fails, the module  looks into the corpus to retun the correctly spelled word. 
-To optimally use the Spell Checker for more accurate match, update the corpus with words based on your project domain,   such as Travel, Insurance, and Entertainment. You can locate the corpus as domainSpecificWords.txt inside the corpus  folder.  
+    1. Checks whether or not the word is present in the built-in dictionary. If present,  the word is assumed to be  
+       correct.  
+    2. If the check against the dictionary fails, the module  looks into the corpus to retun the correctly spelled word. 
+       To optimally use the Spell Checker for more accurate match, update the corpus with words based on your project     
+       domain,   such as Travel, Insurance, and Entertainment. You can locate the corpus as domainSpecificWords.txt inside     
+       the corpus  folder.  
  A separate corpus is maintained so that if your website is regarding 'travel', you can put your own words in the  domainSpecificWords file(corpus folder) which reduces the time for replacing each wrong word as it doesn't have to loop through the entire English dictionary consisting of lakhs of words. Mostly the spell corrected word is an exact match  which the user literally meant. 
  
  Welcome!! 
