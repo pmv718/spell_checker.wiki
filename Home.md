@@ -1,12 +1,10 @@
  ## Domain based Spell Checker
 
  If a word or sentence is passed as an argument to the spell checker, the following are the possibilities:     
-    (i) It checks whether the word is in the dictionary and if it is present, it's obviously the right word and so no 
-         spell correction happens and the same word is returned.      
-    (ii) If the input word is not in the dictionary, spell check matches it with your corpus which can be your own set 
-         of words based on your project domain(travel,restaurants,e-commerce and so on) and brings the most accurate 
-         match. 
-
+ When you pass a word or sentence as an argument to the spell checker, it performs the following steps:  
+1. Checks whether or not the word is present in the built-in dictionary. If present,  the word is assumed to be correct.  
+2. If the check against the dictionary fails, the module  looks into the corpus to retun the correctly spelled word. 
+To optimally use the Spell Checker for more accurate match, update the corpus with words based on your project domain,   such as Travel, Insurance, and Entertainment. You can locate the corpus as domainSpecificWords.txt inside the corpus  folder.  
  A separate corpus is maintained so that if your website is regarding 'travel', you can put your own words in the  domainSpecificWords file(corpus folder) which reduces the time for replacing each wrong word as it doesn't have to loop through the entire English dictionary consisting of lakhs of words. Mostly the spell corrected word is an exact match  which the user literally meant. 
  
  Welcome!! 
