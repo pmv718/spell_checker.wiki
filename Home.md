@@ -13,10 +13,10 @@
  Please follow these steps before using Domain-based spell-checker in your project 
 *** 
   ## Steps : 
-  npm install Domain-based-spellChecker 
+  `npm install domain-based-spellchecker `
 
   ## Test  : 
-   mocha test
+   `mocha test`
 
  ## Uses  :
  ## main.js :
