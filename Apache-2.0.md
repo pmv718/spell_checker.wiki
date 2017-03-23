@@ -1,7 +1,7 @@
 # Domain based Spell Checker
  
  If a word or sentence is passed as an argument to the spell checker, the following are the possibilities
-1. It checks whether the word is in the dictionary and if it is present, it's obviously the right word and so no    
+1. It checks whether the word is in the dictionary and if it is present, it's obviously the right word and so no  
    spell correction happens and the same word is returned. 
 
 2. If the input word is not in the dictionary, spell check matches it with your corpus which can be your own set of
@@ -14,22 +14,26 @@
 
 ***
 
- ** Steps : 
-  npm install Domain-based-spellChecker
+## Steps : 
+   npm install Domain-based-spellChecker
 
- ** Test  : 
+ ## Test  : 
    mocha test
 
- ** Uses  : 
-  main.js :
- let spellcheck = require('./src/Domain-based-spellChecker');
- let wrongWord = 'travl by bs';
- let correctSpell = spellcheck(wrongWord);
- console.log('Wrong word     : '+wrongWord);
- console.log('Corrected word : '+correctSpell.query);
+ ## Uses  : 
+  ### main.js :
+ `let spellcheck = require('./src/Domain-based-spellChecker');`
 
- ** Known issues : 
+ `let wrongWord = 'travl by bs';`
+
+ `let correctSpell = spellcheck(wrongWord);`
+
+ `console.log('Wrong word     : '+wrongWord);`
+
+ `console.log('Corrected word : '+correctSpell.query);`
+
+ ## Known issues : 
    Currently Domain-based spell checker supports only one edit as default.
 
- ** Road map : 
+ ## Road map : 
    A more enhanced version of this should be able to modify its edits for each word to bring up an exact corrected match for the wrong word.
