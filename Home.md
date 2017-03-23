@@ -1,6 +1,6 @@
  ## Domain based Spell Checker
 
- If a word or sentence is passed as an argument to the spell checker, the following are the possibilities:
+ If a word or sentence is passed as an argument to the spell checker, the following are the possibilities:     
     (i) It checks whether the word is in the dictionary and if it is present, it's obviously the right word and so no 
          spell correction happens and the same word is returned.      
     (ii) If the input word is not in the dictionary, spell check matches it with your corpus which can be your own set 
