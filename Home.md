@@ -1,18 +1,21 @@
  ## Domain based Spell Checker
 
  If a word or sentence is passed as an argument to the spell checker, the following are the possibilities:
+
     (i) It checks whether the word is in the dictionary and if it is present, it's obviously the right word and so no    
          spell correction happens and the same word is returned. 
+
     (ii) If the input word is not in the dictionary, spell check matches it with your corpus which can be your own set  
          of words based on your project domain(travel,restaurants,e-commerce and so on) and brings the most accurate 
-         match.
- A separate corpus is maintained so that if your website is regarding 'travel', you can put your own words in the  domainSpecificWords file(corpus folder) which reduces the time for replacing each wrong word as it doesn't have to loop through the entire English dictionary consisting of lakhs of words. Mostly the spell corrected word is an exact match  which the user literally meant.
+         match. 
 
- Welcome!!
- Please follow these steps before using Domain-based spell-checker in your project
-***
+ A separate corpus is maintained so that if your website is regarding 'travel', you can put your own words in the  domainSpecificWords file(corpus folder) which reduces the time for replacing each wrong word as it doesn't have to loop through the entire English dictionary consisting of lakhs of words. Mostly the spell corrected word is an exact match  which the user literally meant. 
+ 
+ Welcome!! 
+ Please follow these steps before using Domain-based spell-checker in your project 
+*** 
   ## Steps : 
-  npm install Domain-based-spellChecker
+  npm install Domain-based-spellChecker 
 
   ## Test  : 
    mocha test
