@@ -21,7 +21,7 @@
 
  ## Uses  :
  ## main.js :
- ` let spellcheck = require('./domain-based-spellchecker');`   
+ ` let spellcheck = require('domain-based-spellchecker');`   
  ` let wrongWord = 'travl by bs';`       
  ` let correctSpell = spellcheck(wrongWord);`      
  ` console.log('Wrong word     : '+wrongWord);`     
