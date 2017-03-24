@@ -11,7 +11,7 @@
  A separate corpus is maintained so that if your website is regarding 'travel', you can put your own words in the  domainSpecificWords file(corpus folder) which reduces the time for replacing each wrong word as it doesn't have to loop through the entire English dictionary consisting of lakhs of words. Mostly the spell corrected word is an exact match  which the user literally meant. 
  
  Welcome!! 
- Please follow these steps before using Domain-based spell-checker in your project 
+ Please follow these steps before using domain-based spell-checker in your project 
 *** 
   ## Steps : 
   `npm install domain-based-spellchecker `
@@ -21,14 +21,14 @@
 
  ## Uses  :
  ## main.js :
- ` let spellcheck = require('./Domain-based-spellChecker');`   
+ ` let spellcheck = require('./domain-based-spellchecker');`   
  ` let wrongWord = 'travl by bs';`       
  ` let correctSpell = spellcheck(wrongWord);`      
  ` console.log('Wrong word     : '+wrongWord);`     
  ` console.log('Corrected word : '+correctSpell.query);`    
 
  ## Known issues : 
-   Currently Domain-based spell checker supports only one edit as default.
+   Currently domain-based spell checker supports only one edit as default.
 
   ## Road map : 
    A more enhanced version of this should be able to modify its edits for each word to bring up an exact corrected match for the   wrong word.
